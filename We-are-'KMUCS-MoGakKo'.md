@@ -1,0 +1,2 @@
+# KMUCS-MoGakKo
+
