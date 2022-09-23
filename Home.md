@@ -11,3 +11,6 @@
 - ![이미지](이미지Url)
 - 자바에 익숙해지기가 목표입니다!
 - [블로그로 이동하기](https://github.com/kjsoo-1010/JAVA_STUDY)
+
+# 진행 상황
+[1주차 진행](https://github.com/KMUCS-MoGakKo/Java_Study/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
