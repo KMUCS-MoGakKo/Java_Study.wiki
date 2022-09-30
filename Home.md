@@ -29,3 +29,4 @@
 
 # 진행 상황
 [1주차 진행](https://github.com/KMUCS-MoGakKo/Java_Study/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
+[2주차 진행](https://github.com/KMUCS-MoGakKo/Java_Study/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
