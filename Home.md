@@ -23,7 +23,8 @@
 - [블로그로 이동하기](https://github.com/mjjunng/TIL)
 
 ## 20171659 윤웅배
-- ![이미지](이미지Url)
+- ![이미지](![KakaoTalk_20220930_170429644](https://user-images.githubusercontent.com/67682840/193224668-87d75c62-83dc-408d-9b35-09276cab22e2.jpg)
+)
 - 자바동작과정 이해하기
 - [블로그로 이동하기](https://devbelly.github.io/)
 
