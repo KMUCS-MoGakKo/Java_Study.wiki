@@ -19,8 +19,8 @@
 
 ## 20191662 정민지
 - ![이미지](이미지Url)
-- 자바 개념을 다른 사람에게 설명할 수 있을 정도로 숙지하기 (면접 대비)
-- [블로그로 이동하기](https://github.com/mjjunng/TIL)
+- 자바 개념을 다른 사람에게 설명할 수 있을 정도로 숙지하기
+- [블로그로 이동하기](https://blog.naver.com/mjjunghp)
 
 ## 20171659 윤웅배
  ![KakaoTalk_20220930_170429644](https://user-images.githubusercontent.com/67682840/193224668-87d75c62-83dc-408d-9b35-09276cab22e2.jpg)
