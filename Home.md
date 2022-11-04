@@ -19,7 +19,7 @@
 
 ## 20191662 정민지
 - ![이미지](이미지Url)
-- 자바 개념을 다른 사람에게 설명할 수 있을 정도로 숙지하기
+- 자바를 다른 사람에게 설명할 수 있을 정도로 숙지하고자 합니다.
 - [블로그로 이동하기](https://blog.naver.com/mjjunghp)
 
 ## 20171659 윤웅배
@@ -32,3 +32,4 @@
 - [2주차 진행](https://github.com/KMUCS-MoGakKo/Java_Study/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
 - [3주차 진행](https://github.com/KMUCS-MoGakKo/Java_Study/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
 - [4주차 진행](https://github.com/KMUCS-MoGakKo/Java_Study/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
+- [5주차 진행](https://github.com/KMUCS-MoGakKo/Java_Study/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
