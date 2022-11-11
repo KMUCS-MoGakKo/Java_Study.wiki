@@ -33,3 +33,4 @@
 - [3주차 진행](https://github.com/KMUCS-MoGakKo/Java_Study/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
 - [4주차 진행](https://github.com/KMUCS-MoGakKo/Java_Study/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
 - [5주차 진행](https://github.com/KMUCS-MoGakKo/Java_Study/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
+- [6주차 진행](https://github.com/KMUCS-MoGakKo/Java_Study/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
