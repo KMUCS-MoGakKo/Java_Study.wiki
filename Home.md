@@ -3,7 +3,7 @@
 
 # 멤버
 ## 20171671 이원주
-- ![이미지](https://avatars.githubusercontent.com/u/87362456?s=400&u=5bfa824b309e36eb69c3d1bfb5e60893260a16d9&v=4)
+- ![이미지](url)
 - 자바 문법을 익히는 것을 넘어, 자바가 어떻게 동작하는지를 이해하고자 합니다.
 - [블로그로 이동하기](https://velog.io/@314_dev)
 
